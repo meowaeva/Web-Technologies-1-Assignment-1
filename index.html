@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My first webpage</title>
+<style>
+	table {
+		width: 100%;
+    	height: 100vh;
+    	border-collapse: collapse;
+    }
+    td {
+    	border: 1px solid;
+        vertical-align: top;
+        padding: 10px;
+        }
+    .menu {
+    	width: 25%;
+        }
+    .content {
+    	width: 75%;
+        text-align: center;
+        }
+    .photo {
+    	width: 150px;
+        height: 150px;
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiF4VcVl1XiT2xKFN_D1Dhin_aozAmryOYLQ&s");
+        background-size: cover;
+        border-radius: 50%;
+        }
+    .schedule {
+        border-collapse: collapse; 
+        width: 20px;  
+        height: 20px;              
+    }
+    .schedule th, .schedule td {
+        border: 1px solid;   
+        padding: 4px 8px;        
+        text-align: center;         
+        }
+</style>
+</head>
+<body>
+	<table>
+    	<tr>
+        	<td class="menu">
+                <div class="photo"></div>
+            	<h2>Menu</h2>
+                <hr>
+                <a href=""></a>
+            </td>
+            <td class="content">
+            	<h1>Utemissova Yeva</h1>
+                <h2>IT-2409</h2>
+                <h3>About Me</h3>
+                <p>My name is Yeva. I study on 2-nd course at Astana IT University. My major is "Computer Science". I also have some interesting hobbies, such as cooking, baking and playing guitar.</p>
+                <hr>
+                <h2>My hobbies</h2>
+                <ol type="1" align="left">
+                	<li>Baking</li>
+                    <li>Cooking</li>
+                    <li>Playing guitar</li>
+                    <li>Fitness</li>
+                    <li>Figure skating</li>
+                </ol>
+                <hr>
+                	<h2>My favorite websites</h2>
+                <ul type="circle" align="left">
+                	<li>www.kinogo.online</li>
+                    <li>www.virtualpiano.net</li>
+                    <li>www.moodle.astanait.edu.kz</li>
+                    <li>www.youtube.com</li>
+                    <li>www.instagram.com</li>
+                </ul>
+                <hr>
+                <h2>My favorite drink</h2>
+                <img src="https://cdn.i-scmp.com/sites/default/files/styles/768x768/public/d8/images/methode/2019/12/31/6b460784-2890-11ea-9939-941d1970c7f1_image_hires_114535.jpg?itok=16PKUiBa&v=1577763941" alt="Bubble tea" width="300" height="300">
+                <br>
+                <a href="https://korfood.ru/blog/articles/vkusnyy-trend-chto-takoe-bubble-tea-i-kak-ego-prigotovit/">Bubble Tea</a>
+                <hr>
+                <h2>My favorite movie</h2>
+                <img src="https://m.media-amazon.com/images/I/81D+KJkO4SL._UF894,1000_QL80_.jpg" alt="Fight Club" width="300" height="400">
+                <br>
+                <a href="https://www.imdb.com/title/tt0137523/">Fight Club Movie</a>
+                <hr>
+                <h2>My favorite city</h2>
+                <img src="https://www.advantour.com/img/georgia/images/tbilisi.jpg" alt="Tbilisi" width="400" height="300">
+                <br>
+                <a href="https://www.advantour.com/rus/georgia/tbilisi.htm">Tbilisi City</a>
+                <hr>
+                <h2>My schedule</h2>
+                <table class="schedule">
+                <tr>
+                    <th>Subject</th>
+                    <th>Day</th>
+                    <th>Time</th>
+                </tr>
+                <tr>
+                    <td>Web Technologies</td>
+                    <td>Monday</td>
+                    <td>14:00</td>
+                </tr>
+                <tr>
+                    <td>Analytic Geometry</td>
+                    <td>Tuesday</td>
+                    <td>16:00</td>
+                </tr>
+                <tr>
+                    <td>Kazakh Language</td>
+                    <td>Friday</td>
+                    <td>10:00</td>
+                </tr>
+                </table>
+                <hr>
+                <h2>Let's get acquainted!</h2>
+                <form>
+                    <label>Your name:
+                    <input type="text" name="username" placeholder="Input your name">
+                    </label>
+                    <br><br>
+
+                    <label>Your email:
+                    <input type="email" name="useremail" placeholder="Input your email">
+                    </label>
+                    <br><br>
+
+                    <label>Your favorite color: 
+                    <input type="color" name="usercolor">
+                    </label>
+                    <br><br>
+
+                    <input type="submit" value="Submit">
+                </form>
+                <hr>
+                <h2>Choose your mood for today!</h2>
+                    <button>&#x1F60E;</button>
+                    <button>&#x1F602;</button>
+                    <button>&#x1F600;</button>
+                <hr>
+                              
+</body>
+</html>
